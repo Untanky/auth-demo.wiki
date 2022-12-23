@@ -1,5 +1,3 @@
-# OAuth2
-
 The server implements the [OAuth2](https://www.rfc-editor.org/rfc/rfc6749) specification. The following authorization grant flows are implemented:
 
 - Authorization Code Grant
